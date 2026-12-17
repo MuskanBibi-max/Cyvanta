@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F4F7FC"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Combined Security Checkup"
+            android:textColor="#172554"
+            android:textSize="25sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Check your online security in one place."
+            android:textColor="#64748B"
+            android:textSize="15sp" />
+
+        <!-- URL CHECK -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="1. Website Security"
+            android:textColor="#1E3A8A"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/etCheckupUrl"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:hint="Enter website URL"
+            android:inputType="textUri"
+            android:padding="12dp"
+            android:textColor="#000000"
+            android:backgroundTint="#2563EB" />
+
+        <!-- MESSAGE CHECK -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="2. Message Security"
+            android:textColor="#1E3A8A"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/etCheckupMessage"
+            android:layout_width="match_parent"
+            android:layout_height="120dp"
+            android:layout_marginTop="8dp"
+            android:gravity="top"
+            android:hint="Enter a message to analyze"
+            android:inputType="textMultiLine"
+            android:padding="12dp"
+            android:textColor="#000000"
+            android:backgroundTint="#2563EB" />
+
+        <!-- PRIVACY CHECK -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="3. Privacy Security"
+            android:textColor="#1E3A8A"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <CheckBox
+            android:id="@+id/cbCheckupPublicWifi"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="I frequently use public Wi-Fi"
+            android:textColor="#334155" />
+
+        <CheckBox
+            android:id="@+id/cbCheckupWeakPassword"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="I reuse weak passwords"
+            android:textColor="#334155" />
+
+        <CheckBox
+            android:id="@+id/cbCheckupNoTwoFactor"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="I have not enabled two-factor authentication"
+            android:textColor="#334155" />
+
+        <Button
+            android:id="@+id/btnStartCheckup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="Start Complete Checkup"
+            android:textAllCaps="false" />
+
+        <!-- RESULTS -->
+
+        <TextView
+            android:id="@+id/tvCheckupResult"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:background="#FFFFFF"
+            android:padding="16dp"
+            android:text="Your security report will appear here."
+            android:textColor="#172554"
+            android:textSize="16sp"
+            android:visibility="gone" />
+
+    </LinearLayout>
+
+</ScrollView>

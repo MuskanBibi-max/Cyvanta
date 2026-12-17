@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F4F7FC"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="CYVANTA SECURITY"
+            android:textColor="#2563EB"
+            android:textSize="13sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="QR Code Security Scanner"
+            android:textColor="#172554"
+            android:textSize="25sp"
+            android:textStyle="bold"
+            android:layout_marginTop="12dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Scan QR codes and check whether their links contain suspicious warning signs."
+            android:textColor="#64748B"
+            android:textSize="14sp"
+            android:layout_marginTop="8dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Scan a QR code to inspect its content."
+            android:textColor="#172554"
+            android:textSize="17sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:padding="25dp"
+            android:layout_marginTop="25dp"
+            android:background="#E0EAFE" />
+
+        <Button
+            android:id="@+id/btnStartScan"
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:text="START QR SCANNING"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#2563EB"
+            android:layout_marginTop="20dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="SCAN RESULT"
+            android:textColor="#172554"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginTop="30dp" />
+
+        <TextView
+            android:id="@+id/tvQrResult"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="QR content will appear here."
+            android:textColor="#475569"
+            android:textSize="15sp"
+            android:padding="15dp"
+            android:layout_marginTop="10dp"
+            android:background="#FFFFFF" />
+
+        <TextView
+            android:id="@+id/tvQrRisk"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Security analysis will appear here."
+            android:textColor="#166534"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:padding="15dp"
+            android:layout_marginTop="15dp"
+            android:background="#DCFCE7" />
+
+    </LinearLayout>
+</ScrollView>

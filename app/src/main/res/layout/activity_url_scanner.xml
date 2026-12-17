@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F4F7FC"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="CYVANTA SECURITY"
+            android:textColor="#2563EB"
+            android:textStyle="bold"
+            android:textSize="13sp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="URL Threat Scanner"
+            android:textColor="#172554"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:layout_marginTop="12dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Check suspicious links before opening them."
+            android:textColor="#64748B"
+            android:textSize="14sp"
+            android:layout_marginTop="6dp"
+            android:layout_marginBottom="22dp" />
+
+        <EditText
+            android:id="@+id/etUrl"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Enter website URL"
+            android:inputType="textUri"
+            android:singleLine="true"
+            android:padding="14dp"
+            android:backgroundTint="#2563EB" />
+
+        <Button
+            android:id="@+id/btnScan"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="SCAN URL"
+            android:textStyle="bold"
+            android:layout_marginTop="16dp"
+            android:backgroundTint="#2563EB" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="SCAN RESULTS"
+            android:textColor="#172554"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:layout_marginTop="30dp" />
+
+        <TextView
+            android:id="@+id/tvRiskLevel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Risk Level: Not scanned"
+            android:textColor="#172554"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:paddingTop="15dp" />
+
+        <TextView
+            android:id="@+id/tvRiskScore"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Risk Score: --/100"
+            android:textColor="#2563EB"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:paddingTop="8dp" />
+
+        <TextView
+            android:id="@+id/tvDetails"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Scan details will appear here."
+            android:textColor="#475569"
+            android:textSize="15sp"
+            android:paddingTop="15dp" />
+
+        <TextView
+            android:id="@+id/tvRecommendation"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Security recommendations will appear here."
+            android:textColor="#166534"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:padding="15dp"
+            android:layout_marginTop="18dp"
+            android:background="#DCFCE7" />
+
+    </LinearLayout>
+</ScrollView>

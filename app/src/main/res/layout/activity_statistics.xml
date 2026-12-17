@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F3F6FC"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Security Statistics"
+            android:textColor="#172B4D"
+            android:textSize="25sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Overview of your security scans"
+            android:textColor="#64748B"
+            android:textSize="14sp"
+            android:gravity="center"
+            android:layout_marginBottom="24dp" />
+
+        <TextView
+            android:id="@+id/tvTotalScans"
+            android:layout_width="match_parent"
+            android:layout_height="100dp"
+            android:background="#DCEAFE"
+            android:gravity="center"
+            android:text="Total Scans: 0"
+            android:textColor="#123B70"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="14dp" />
+
+        <TextView
+            android:id="@+id/tvSafeScans"
+            android:layout_width="match_parent"
+            android:layout_height="85dp"
+            android:background="#DCFCE7"
+            android:gravity="center"
+            android:text="Safe Scans: 0"
+            android:textColor="#166534"
+            android:textSize="19sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="14dp" />
+
+        <TextView
+            android:id="@+id/tvSuspiciousScans"
+            android:layout_width="match_parent"
+            android:layout_height="85dp"
+            android:background="#FEF3C7"
+            android:gravity="center"
+            android:text="Suspicious Scans: 0"
+            android:textColor="#92400E"
+            android:textSize="19sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="14dp" />
+
+        <TextView
+            android:id="@+id/tvHighRiskScans"
+            android:layout_width="match_parent"
+            android:layout_height="85dp"
+            android:background="#FEE2E2"
+            android:gravity="center"
+            android:text="High Risk Scans: 0"
+            android:textColor="#991B1B"
+            android:textSize="19sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="22dp" />
+
+        <Button
+            android:id="@+id/btnRefreshStats"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Refresh Statistics" />
+
+        <Button
+            android:id="@+id/btnBackStats"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Back to Dashboard"
+            android:layout_marginTop="8dp" />
+
+    </LinearLayout>
+</ScrollView>

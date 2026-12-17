@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Cyvanta</string>
+    <string name="url_scanner_title">URL Threat Scanner</string>
+    <string name="url_scanner_subtitle">Check suspicious URL patterns for security risks</string>
+    <string name="hint_enter_url">Enter a website address (e.g. example.com)</string>
+    <string name="btn_scan_url">Scan URL</string>
+    <string name="scan_results_header">Scan Results</string>
+    <string name="default_risk_level">Risk Level: -</string>
+    <string name="default_risk_score">Risk Score: -</string>
+    <string name="default_details">Analysis details will appear here after scanning.</string>
+    <string name="default_recommendation">Recommendations will appear here after scanning.</string>
+    <string name="risk_level_format">Risk Level: %1$s</string>
+    <string name="risk_score_format">Risk Score: %1$d/100</string>
+    <string name="err_enter_url">Please enter a URL</string>
+    <string name="err_invalid_url">Please enter a valid URL</string>
+</resources>

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F4F7FB"
+    android:padding="16dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Cyvanta Navigation"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#12345A"
+        android:padding="12dp" />
+
+    <com.google.android.material.tabs.TabLayout
+        android:id="@+id/tabLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:tabMode="fixed"
+        app:tabGravity="fill"
+        app:tabIndicatorColor="#12345A"
+        app:tabSelectedTextColor="#12345A"
+        app:tabTextColor="#777777" />
+
+    <TextView
+        android:id="@+id/tvTabTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Welcome to Cyvanta"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="#12345A"
+        android:layout_marginTop="35dp" />
+
+    <TextView
+        android:id="@+id/tvTabDescription"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Manage your digital security."
+        android:textSize="16sp"
+        android:textColor="#333333"
+        android:layout_marginTop="12dp" />
+
+    <Button
+        android:id="@+id/btnOpenTab"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Open Section"
+        android:layout_marginTop="25dp"
+        android:backgroundTint="#12345A" />
+
+</LinearLayout>

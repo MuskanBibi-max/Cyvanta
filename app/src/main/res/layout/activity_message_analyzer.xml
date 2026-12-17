@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F4F7FC"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="CYVANTA SECURITY"
+            android:textColor="#2563EB"
+            android:textSize="13sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Message Analyzer"
+            android:textColor="#172554"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:layout_marginTop="12dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Analyze suspicious SMS messages and identify possible phishing attempts."
+            android:textColor="#64748B"
+            android:textSize="14sp"
+            android:layout_marginTop="6dp"
+            android:layout_marginBottom="22dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Enter your message"
+            android:textColor="#172554"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:layout_marginBottom="8dp" />
+
+        <EditText
+            android:id="@+id/etMessage"
+            android:layout_width="match_parent"
+            android:layout_height="150dp"
+            android:hint="Paste suspicious message here..."
+            android:gravity="top|start"
+            android:textColor="#000000"
+            android:inputType="textMultiLine|textCapSentences"
+            android:padding="14dp"
+            android:backgroundTint="#2563EB" />
+
+        <Button
+            android:id="@+id/btnAnalyze"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="ANALYZE MESSAGE"
+            android:textStyle="bold"
+            android:layout_marginTop="16dp"
+            android:backgroundTint="#2563EB" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="ANALYSIS RESULTS"
+            android:textColor="#172554"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginTop="30dp" />
+
+        <TextView
+            android:id="@+id/tvMessageRisk"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Risk Level: Not analyzed"
+            android:textColor="#172554"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:paddingTop="15dp" />
+
+        <TextView
+            android:id="@+id/tvMessageScore"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Risk Score: --/100"
+            android:textColor="#2563EB"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:paddingTop="8dp" />
+
+        <TextView
+            android:id="@+id/tvMessageDetails"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Analysis details will appear here."
+            android:textColor="#475569"
+            android:textSize="15sp"
+            android:paddingTop="15dp" />
+
+        <TextView
+            android:id="@+id/tvMessageAdvice"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Security recommendations will appear here."
+            android:textColor="#166534"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:padding="15dp"
+            android:layout_marginTop="18dp"
+            android:background="#DCFCE7" />
+
+    </LinearLayout>
+</ScrollView>
